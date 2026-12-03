@@ -26,7 +26,6 @@ public class CarrelloController implements CartsApi {
     }
 
     @Override
-    @PreAuthorize("hasAuthority('CUSTOMER')")
     public ResponseEntity<CarrelloDto> createCart(String userId) throws Exception {
         CarrelloDto carrelloDto;
         carrelloDto = carrelloService.createCarrello(userId);

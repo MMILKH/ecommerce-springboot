@@ -1,5 +1,10 @@
 package com.ecommerce.ecommerce.dto;
 
+import lombok.Getter;
+import lombok.Setter;
+
+@Setter
+@Getter
 public class JwtResponse {
     private String token;
     private UtenteDto utente;
@@ -11,19 +16,4 @@ public class JwtResponse {
         this.utente = utente;
     }
 
-    public String getToken() {
-        return token;
-    }
-
-    public void setToken(String token) {
-        this.token = token;
-    }
-
-    public UtenteDto getUtente() {
-        return utente;
-    }
-
-    public void setUtente(UtenteDto utente) {
-        this.utente = utente;
-    }
 }

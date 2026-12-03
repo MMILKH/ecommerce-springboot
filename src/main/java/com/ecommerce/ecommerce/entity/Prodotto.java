@@ -43,4 +43,17 @@ public class Prodotto {
 
     @Column(name = "PREZZO", nullable = false, precision = 10, scale = 2)
     private BigDecimal prezzo;
+
+    public Prodotto( String sku, String nome, String descrizioneBreve, String descrizionee, String url, String varie, int disponibilita, int statoPub, BigDecimal prezzo) {
+        this.sku = sku;
+        this.descrizioneBreve = descrizioneBreve;
+        this.descrizionee = descrizionee;
+        this.immagine = url;
+        this.categoria = varie;
+        this.disponibilita = disponibilita;
+        this.prezzo = prezzo;
+        this.statoPub = statoPub;
+        this.nome = nome;
+
+    }
 }
